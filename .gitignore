@@ -1,0 +1,12 @@
+config/admin.yaml
+config/wargakita.env
+.env
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+frontend/dist/
+uploads/*
+!uploads/.gitkeep
+*.log
+.DS_Store

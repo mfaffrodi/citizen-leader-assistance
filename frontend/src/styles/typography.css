@@ -1,0 +1,54 @@
+/* Google Sans — override variabel font Vuetify (--v-font-body / --v-font-heading) */
+:root,
+html,
+body,
+#app {
+  --v-font-body: 'Google Sans', sans-serif;
+  --v-font-heading: 'Google Sans', sans-serif;
+  font-family: 'Google Sans', sans-serif;
+}
+
+.v-application {
+  --v-font-body: 'Google Sans', sans-serif;
+  --v-font-heading: 'Google Sans', sans-serif;
+  font-family: 'Google Sans', sans-serif !important;
+}
+
+/* Komponen Vuetify yang set font-family eksplisit */
+.v-application .v-btn,
+.v-application .v-field,
+.v-application .v-field__input,
+.v-application .v-label,
+.v-application .v-card-title,
+.v-application .v-card-subtitle,
+.v-application .v-card-text,
+.v-application .v-list-item-title,
+.v-application .v-list-item-subtitle,
+.v-application .v-list-subheader,
+.v-application .v-toolbar-title,
+.v-application .v-data-table,
+.v-application .v-tab,
+.v-application .v-chip,
+.v-application .v-alert,
+.v-application .v-menu,
+.v-application .v-table,
+.v-application [class*='text-h'],
+.v-application [class*='text-body'],
+.v-application [class*='text-subtitle'],
+.v-application [class*='text-caption'],
+.v-application [class*='text-overline'] {
+  font-family: var(--v-font-body) !important;
+}
+
+/* Pertahankan font ikon Material Design Icons */
+.mdi,
+.mdi::before {
+  font-family: 'Material Design Icons' !important;
+}
+
+input,
+textarea,
+button,
+select {
+  font-family: inherit;
+}

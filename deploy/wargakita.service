@@ -1,0 +1,16 @@
+[Unit]
+Description=WargaKita API
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/citizen-leader-assistance/backend
+EnvironmentFile=-/home/ubuntu/citizen-leader-assistance/config/wargakita.env
+Environment=PATH=/home/ubuntu/citizen-leader-assistance/backend/.venv/bin:/usr/bin:/bin
+ExecStart=/home/ubuntu/citizen-leader-assistance/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8788 --workers 1
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
